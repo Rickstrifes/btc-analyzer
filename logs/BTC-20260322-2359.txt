@@ -1,0 +1,153 @@
+[INFO] DNS patch aktif: {'api.binance.com': '99.86.16.124', 'stream.binance.com': '52.198.218.136', 'data.binance.com': '18.182.139.29', 'fapi.binance.com': '3.165.75.123'}
+[INFO] Fetching derivatives data (Funding Rate & L/S Ratio)...
+[INFO] Fetching Open Interest data...
+[INFO] Fetching data teknikal 4H...
+[INFO] Fetching data teknikal 1H...
+[INFO] Fetching data teknikal 15m...
+[INFO] Fetching data 1D untuk ATR...
+[INFO] Fetching Polymarket: bitcoin-up-or-down-on-march-23-2026
+[INFO] Fetching odds...
+
+═══════════════════════════════════════════════════════════
+🌙 ANALISA NIGHT MODE - [22 Maret 2026]
+   ID Analisa  : BTC-20260322-2359
+   Sisa waktu  : ~23 jam (entry optimal)
+   Mode        : NIGHT (4H + 15m + Derivatives)
+   Catatan     : 1H dilewati — belum valid di awal market
+═══════════════════════════════════════════════════════════
+
+📍 POLYMARKET
+Price to Beat   : $68,835.40
+Harga BTC skrg  : $68,824.33
+Arah sementara  : ▼ DOWN sementara (selisih $11.07 dari Price to Beat)
+Odds saat ini   : Up 50¢ / Down 51¢
+
+📊 CHART 4H
+EMA 20 (4H)     : $69,947.99
+EMA 50 (4H)     : $70,704.19
+Posisi harga    : di bawah EMA 20 & 50
+RSI (4H)        : 37.43
+Posisi di BOLL  : tengah
+Volume (4H)     : turun
+EMA Cross (4H)  : tidak ada cross
+MACD Line (4H)  : -746.04
+Signal Line(4H) : -631.1
+Histogram (4H)  : -114.94 (negatif)
+MACD Status     : bearish (MACD di bawah Signal)
+BB Rejection(4H): Tidak ada rejection
+Stoch RSI(4H)   : %K=29.2 | %D=22.0 → %K > %D (bullish bias)
+OBV (4H)        : turun | Konfirmasi DOWN — harga turun + OBV turun (volume mendukung)
+
+📏 SUPPORT & RESISTANCE (4H)
+Resistance 1     : $70,902 (2 sentuhan)
+Resistance 2     : $74,480 (2 sentuhan)
+Support 1        : $68,170 (2 sentuhan)
+Posisi harga    : Di antara support $68,170 dan resistance $70,902
+Sinyal          : Tidak ada sinyal S/R
+
+📊 CHART 15m
+EMA 20 (15m)    : $68,769.01
+EMA 50 (15m)    : $68,909.10
+Posisi harga    : di antara EMA 20 & 50
+RSI (15m)       : 51.96
+Stoch RSI(15m)  : %K=35.9 | %D=37.4 → %K < %D (bearish bias)
+OBV (15m)       : naik | Divergence BULLISH — harga turun tapi OBV naik (dump palsu)
+Price Action(15m): Higher High + Higher Low (bullish)
+BB Rejection(15m): Tidak ada rejection
+Volume (15m)    : turun
+
+🔀 MULTI-TIMEFRAME CONFLUENCE
+15m bias        : BULLISH
+1H bias         : N/A (dilewati — night mode)
+4H bias         : BEARISH
+Confluence      : CONFLICTED → 0 poin
+
+📐 VOLATILITAS & PROBABILITAS
+ATR (1D)         : $2,578.24 (rata-rata gerak BTC per hari)
+Range ekspektasi : $66,257.16 — $71,413.64
+BB Width (4H)    : 4.56%
+BB Width avg(4H) : 7.13% (rata-rata 20 candle sebelumnya)
+Status volatilitas: BB Squeeze — volatilitas rendah, breakout akan terjadi
+
+📊 ESTIMASI PELUANG
+Selisih vs PTB   : $11.07 (0.4% dari ATR harian)
+Peluang berbalik : SANGAT MUNGKIN berbalik (selisih < 25% ATR)
+Faktor waktu     : cukup waktu untuk berbalik (23 jam)
+Kesimpulan       : Dengan selisih 0.4% ATR dan sisa 23 jam, UP masih realistis tapi tidak dominan
+
+📡 DERIVATIVES DATA
+Funding Rate    : -0.0068% → Neutral [neutral (0 poin)] [night mode — threshold sensitif]
+Top Trader 4H    : Long 50.4% | Short 49.5% [neutral (0 poin)]
+Top Trader 12H  : Long 50.3% | Short 49.7% (konfirmasi)
+Taker Buy/Sell  : Buy 74.8% | Sell 25.2% → momentum BELI dominan
+Sentiment       : Seimbang (50.4%) — neutral
+Open Interest   : $6.04B (4j lalu: $6.09B)
+OI Trend (4j)   : turun 0.83%
+OI Signal       : OI turun 0.8% + harga turun → NETRAL (ambiguous tanpa konfirmasi FR negatif)
+
+🔥 LIQUIDATION HEATMAP (dari screenshot manual)
+Tidak ada data hari ini
+
+📰 MOHON CHECK DATA EKONOMI HARI INI
+
+⚡ LEADING INDICATORS SUMMARY
+─────────────────────────────────────────────
+Funding Rate   : -0.0068% → 0 poin
+Open Interest  : OI turun 0.8% + harga turun → NETRAL (ambiguous tanpa konfirmasi FR negatif)
+               → 0 poin
+Taker Buy/Sell : Buy 74.8% → UP +1
+OBV 4H         : turun → DOWN +1
+OBV 15m        : Divergence BULLISH — harga turun tapi OBV naik (dump palsu) → UP +1
+Stoch RSI 4H   : %K=29.2 → UP +1
+MTF Confluence : CONFLICTED → 0 poin
+─────────────────────────────────────────────
+Leading bias   : UP 3 poin | DOWN 1 poin
+Kesimpulan     : Leading indicators condong ke UP
+
+📊 TRACK RECORD
+Bankroll       : $175.58 (+$97.51 dari awal $78.07)
+Total Trades   : 11 (W: 6 | L: 4)
+Winrate        : 54.5%
+Total PnL      : +$14.77
+
+📈 5 TRADE TERAKHIR
+  Tanggal      Posisi  Odds    Bet Hasil        PnL
+  ------------ ------ ----- ------ ------- --------
+  2026-03-22   DOWN     52¢ $13.00 OPEN      +$0.00
+  2026-03-22   DOWN     55¢ $10.83 MENANG    +$8.86
+  2026-03-21   DOWN     20¢ $20.00 KALAH    -$20.00
+  2026-03-20   DOWN     30¢  $6.00 KALAH     -$3.80
+  2026-03-20   DOWN     37¢ $20.00 KALAH    -$10.26
+
+
+💾 Log tersimpan: BTC-20260322-2359
+   JSON : logs/BTC-20260322-2359.json
+   TXT  : logs/BTC-20260322-2359.txt
+
+📊 COMPARE MODE — vs BTC-20260322-2328
+──────────────────────────────────────────────────────────────
+                                 Lama   Sekarang    Perubahan
+──────────────────────────────────────────────────────────────
+BTC Price                  $68,710.00 $68,824.33       +114 ↑
+Price to Beat              $68,835.40 $68,835.40         +0 →
+Selisih vs PTB                   -125        -11       +114 ↑
+Arah sementara                   DOWN       DOWN
+──────────────────────────────────────────────────────────────
+Odds UP                           49¢        50¢        +1¢ ↑
+Odds DOWN                         52¢        51¢        -1¢ ↓
+──────────────────────────────────────────────────────────────
+Skor UP                             5          5      +0.00 →
+Skor DOWN                           7          6      -1.00 ↓
+Confidence                        LOW        LOW
+Rekomendasi (skor)               SKIP       SKIP
+──────────────────────────────────────────────────────────────
+RSI 4H                          36.75      37.43      +0.68 ↑
+RSI 1H                          36.93      38.87      +1.94 ↑
+BB Width 4H                     4.60%      4.56%     -0.04% ↓
+ATR 1D                      $2,578.24  $2,578.24         +0 →
+──────────────────────────────────────────────────────────────
+Funding Rate                 -0.0068%   -0.0068%     +0.00% →
+Long % (4H)                     50.4%      50.4%     +0.00% →
+Taker Buy %                     39.6%      74.8%    +35.28% ↑
+──────────────────────────────────────────────────────────────
+═══════════════════════════════════════════════════════════

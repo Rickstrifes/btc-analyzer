@@ -1,0 +1,122 @@
+[INFO] DNS patch aktif: {'api.binance.com': '108.158.2.161', 'stream.binance.com': '18.182.195.48', 'data.binance.com': '3.112.155.129', 'fapi.binance.com': '3.165.75.112'}
+[INFO] Fetching derivatives data (Funding Rate & L/S Ratio)...
+[INFO] Fetching Open Interest data...
+[INFO] Fetching data teknikal 4H...
+[INFO] Fetching data teknikal 1H...
+[INFO] Fetching data teknikal 15m...
+[INFO] Fetching data 1D untuk ATR...
+[INFO] Fetching Polymarket: bitcoin-up-or-down-on-march-23-2026
+[INFO] Fetching odds...
+
+═══════════════════════════════════════════════════════════
+🕚 ANALISA POLYMARKET BTC - [23 Maret 2026]
+   ID Analisa  : BTC-20260323-0757
+   Sisa waktu  : 15 jam 2 menit
+═══════════════════════════════════════════════════════════
+
+📍 POLYMARKET
+Price to Beat   : $68,835.40
+Harga BTC skrg  : $67,720.63
+Arah sementara  : ▼ DOWN sementara (selisih $1,114.77 dari Price to Beat)
+Odds saat ini   : Up 28¢ / Down 73¢
+
+📊 CHART 4H
+EMA 20 (4H)     : $69,507.06
+EMA 50 (4H)     : $70,411.28
+Posisi harga    : di bawah EMA 20 & 50
+RSI (4H)        : 31.55
+Posisi di BOLL  : tengah
+Volume (4H)     : turun
+EMA Cross (4H)  : tidak ada cross
+MACD Line (4H)  : -906.63
+Signal Line(4H) : -727.43
+Histogram (4H)  : -179.2 (negatif)
+MACD Status     : bearish (MACD di bawah Signal)
+BB Rejection(4H): Tidak ada rejection
+Stoch RSI(4H)   : %K=10.7 | %D=18.8 → oversold (10.7) | %K < %D (bearish bias)
+OBV (4H)        : turun | Konfirmasi DOWN — harga turun + OBV turun (volume mendukung)
+
+📏 SUPPORT & RESISTANCE (4H)
+Resistance 1     : $70,902 (2 sentuhan)
+Resistance 2     : $74,480 (2 sentuhan)
+Support         : Tidak ada level kuat terdeteksi
+Posisi harga    : Di bawah resistance $70,902
+Sinyal          : Baru break support $68,170 ke bawah → bearish
+
+📊 CHART 15m
+EMA 20 (15m)    : $68,070.41
+EMA 50 (15m)    : $68,328.00
+Posisi harga    : di bawah EMA 20 & 50
+RSI (15m)       : 36.86
+Stoch RSI(15m)  : %K=39.8 | %D=48.9 → %K < %D (bearish bias)
+OBV (15m)       : naik | Divergence BULLISH — harga turun tapi OBV naik (dump palsu)
+Price Action(15m): Mixed (sinyal konflik)
+BB Rejection(15m): Tidak ada rejection
+Volume (15m)    : turun
+
+🔀 MULTI-TIMEFRAME CONFLUENCE
+15m bias        : BEARISH
+1H bias         : BEARISH
+4H bias         : BEARISH
+Confluence      : STRONG DOWN CONFLUENCE → DOWN +2
+
+📊 CHART 1H
+EMA 20 (1H)     : $68,559.44
+EMA 50 (1H)     : $69,249.11
+Posisi harga    : di bawah EMA 20 & 50
+RSI (1H)        : 30.04
+Volume (1H)     : normal
+VWAP (1H)       : $68,056.10
+Posisi vs VWAP  : di bawah VWAP (bearish bias)
+Price Action(1H): Lower High (bearish)
+BB Rejection(1H): Tidak ada rejection
+Stoch RSI(1H)   : %K=66.4 | %D=58.7 → %K > %D (bullish bias)
+
+📐 VOLATILITAS & PROBABILITAS
+ATR (1D)         : $2,419.05 (rata-rata gerak BTC per hari)
+Range ekspektasi : $66,416.35 — $71,254.45
+BB Width (4H)    : 6.02%
+BB Width avg(4H) : 6.77% (rata-rata 20 candle sebelumnya)
+Status volatilitas: Volatilitas normal
+
+📊 ESTIMASI PELUANG
+Selisih vs PTB   : $1,114.77 (46.1% dari ATR harian)
+Peluang berbalik : MUNGKIN berbalik (selisih 25-50% ATR)
+Faktor waktu     : waktu terbatas (15 jam)
+Kesimpulan       : Dengan selisih 46.1% ATR dan sisa 15 jam, UP masih realistis tapi tidak dominan
+
+📡 DERIVATIVES DATA
+Funding Rate    : -0.0021% → Neutral [neutral (0 poin)]
+Top Trader 4H    : Long 51.2% | Short 48.8% [neutral (0 poin)]
+Top Trader 12H  : Long 51.2% | Short 48.8% (konfirmasi)
+Taker Buy/Sell  : Buy 46.0% | Sell 54.0% → momentum JUAL dominan
+Sentiment       : Seimbang (51.2%) — neutral
+Open Interest   : $5.87B (4j lalu: $5.93B)
+OI Trend (4j)   : turun 1.03%
+OI Signal       : OI turun 1.0% + harga turun → NETRAL (ambiguous tanpa konfirmasi FR negatif)
+
+🔥 LIQUIDATION HEATMAP (dari screenshot manual)
+Tidak ada data hari ini
+
+📰 MOHON CHECK DATA EKONOMI HARI INI
+
+📊 TRACK RECORD
+Bankroll       : $188.58 (+$110.51 dari awal $78.07)
+Total Trades   : 10 (W: 6 | L: 4)
+Winrate        : 60.0%
+Total PnL      : +$14.77
+
+📈 5 TRADE TERAKHIR
+  Tanggal      Posisi  Odds    Bet Hasil        PnL
+  ------------ ------ ----- ------ ------- --------
+  2026-03-22   DOWN     52¢ $13.00 CANCEL    +$0.00
+  2026-03-22   DOWN     55¢ $10.83 MENANG    +$8.86
+  2026-03-21   DOWN     20¢ $20.00 KALAH    -$20.00
+  2026-03-20   DOWN     30¢  $6.00 KALAH     -$3.80
+  2026-03-20   DOWN     37¢ $20.00 KALAH    -$10.26
+
+
+💾 Log tersimpan: BTC-20260323-0757
+   JSON : logs/BTC-20260323-0757.json
+   TXT  : logs/BTC-20260323-0757.txt
+═══════════════════════════════════════════════════════════

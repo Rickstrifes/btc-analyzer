@@ -1,0 +1,136 @@
+[INFO] DNS patch aktif: {'api.binance.com': '108.158.2.161', 'stream.binance.com': '54.150.236.146', 'data.binance.com': '54.250.119.45', 'fapi.binance.com': '3.165.75.97', 'www.deribit.com': '104.18.5.240', 'api.alternative.me': '54.39.131.114'}
+[INFO] Fetching derivatives data (Funding Rate & L/S Ratio)...
+[INFO] Fetching Open Interest data...
+[INFO] Fetching Options Max Pain (Deribit)...
+[INFO] Fetching Fear & Greed Index...
+[INFO] Fetching data teknikal 4H...
+[INFO] Fetching data teknikal 1H...
+[INFO] Fetching data teknikal 15m...
+[INFO] Fetching data 1D untuk ATR...
+[INFO] Fetching Polymarket: bitcoin-up-or-down-on-march-23-2026
+[INFO] Fetching odds...
+
+═══════════════════════════════════════════════════════════
+🕚 ANALISA POLYMARKET BTC - [23 Maret 2026]
+   ID Analisa  : BTC-20260323-0848
+   Sisa waktu  : 14 jam 11 menit
+═══════════════════════════════════════════════════════════
+
+📍 POLYMARKET
+Price to Beat   : $68,835.40
+Harga BTC skrg  : $67,982.59
+Arah sementara  : ▼ DOWN sementara (selisih $852.81 dari Price to Beat)
+Odds saat ini   : Up 32¢ / Down 69¢
+
+📊 CHART 4H
+EMA 20 (4H)     : $69,532.01
+EMA 50 (4H)     : $70,421.55
+Posisi harga    : di bawah EMA 20 & 50
+RSI (4H)        : 33.59
+Posisi di BOLL  : tengah
+Volume (4H)     : turun
+EMA Cross (4H)  : tidak ada cross
+MACD Line (4H)  : -885.74
+Signal Line(4H) : -723.25
+Histogram (4H)  : -162.49 (negatif)
+MACD Status     : bearish (MACD di bawah Signal)
+BB Rejection(4H): Tidak ada rejection
+Stoch RSI(4H)   : %K=15.2 | %D=20.3 → oversold (15.2) | %K < %D (bearish bias)
+OBV (4H)        : turun | Konfirmasi DOWN — harga turun + OBV turun (volume mendukung)
+
+📏 SUPPORT & RESISTANCE (4H)
+Resistance 1     : $70,902 (2 sentuhan)
+Resistance 2     : $74,480 (2 sentuhan)
+Support         : Tidak ada level kuat terdeteksi
+Posisi harga    : Di bawah resistance $70,902
+Sinyal          : Baru break support $68,170 ke bawah → bearish
+
+📊 CHART 15m
+EMA 20 (15m)    : $68,042.35
+EMA 50 (15m)    : $68,281.29
+Posisi harga    : di bawah EMA 20 & 50
+RSI (15m)       : 46.26
+Stoch RSI(15m)  : %K=80.3 | %D=68.2 → overbought (80.3) | %K > %D (bullish bias)
+OBV (15m)       : naik | Konfirmasi UP — harga naik + OBV naik (volume mendukung)
+Price Action(15m): Mixed (sinyal konflik)
+BB Rejection(15m): Tidak ada rejection
+Volume (15m)    : turun
+
+🔀 MULTI-TIMEFRAME CONFLUENCE
+15m bias        : BULLISH
+1H bias         : BEARISH
+4H bias         : BEARISH
+Confluence      : WEAK DOWN CONFLUENCE → DOWN +1
+
+📊 CHART 1H
+EMA 20 (1H)     : $68,500.14
+EMA 50 (1H)     : $69,195.52
+Posisi harga    : di bawah EMA 20 & 50
+RSI (1H)        : 36.91
+Volume (1H)     : turun
+VWAP (1H)       : $68,036.96
+Posisi vs VWAP  : di VWAP (neutral)
+Price Action(1H): Lower High (bearish)
+BB Rejection(1H): Tidak ada rejection
+Stoch RSI(1H)   : %K=62.3 | %D=61.8 → %K > %D (bullish bias)
+
+📐 VOLATILITAS & PROBABILITAS
+ATR (1D)         : $2,419.05 (rata-rata gerak BTC per hari)
+Range ekspektasi : $66,416.35 — $71,254.45
+BB Width (4H)    : 5.89%
+BB Width avg(4H) : 6.77% (rata-rata 20 candle sebelumnya)
+Status volatilitas: Volatilitas normal
+
+📊 ESTIMASI PELUANG
+Selisih vs PTB   : $852.81 (35.3% dari ATR harian)
+Peluang berbalik : MUNGKIN berbalik (selisih 25-50% ATR)
+Faktor waktu     : waktu terbatas (14 jam)
+Kesimpulan       : Dengan selisih 35.3% ATR dan sisa 14 jam, UP masih realistis tapi tidak dominan
+
+📡 DERIVATIVES DATA
+Funding Rate    : -0.0021% → Neutral [neutral (0 poin)]
+Top Trader 4H    : Long 51.2% | Short 48.8% [neutral (0 poin)]
+Top Trader 12H  : Long 51.2% | Short 48.8% (konfirmasi)
+Taker Buy/Sell  : Buy 52.0% | Sell 48.0% → momentum BELI dominan
+Sentiment       : Seimbang (51.2%) — neutral
+Open Interest   : $5.93B (4j lalu: $5.96B)
+OI Trend (4j)   : turun 0.41%
+OI Signal       : OI turun 0.4% + harga naik → LONG UNWIND (pump lemah)
+
+🧠 OPTIONS & SENTIMENT
+Max Pain (23MAR26)  : $69,500 (24 strikes)
+Gravitasi Max Pain : Harga di bawah -$1,517 → gravitasi UP [UP +1]
+Fear & Greed       : 8 (Extreme Fear) → Extreme Fear → contrarian UP +1 | Kemarin: 10 | Δ: -2
+Exchange Flow (est): NETRAL
+OI Change 24H      : +0.4% → Perubahan OI kecil (+0.38%) → tidak signifikan
+
+🔥 LIQUIDATION HEATMAP (dari screenshot manual)
+Tidak ada data hari ini
+
+📰 MOHON CHECK DATA EKONOMI HARI INI
+
+⚔️  CONFLICT RATIO
+Skor final      : UP 5 vs DOWN 15 (selisih 10)
+Conflict Ratio  : 0.33 → KONSISTEN
+                  ✅ Arah dominan cukup jelas
+
+📊 TRACK RECORD
+Bankroll       : $188.58 (+$110.51 dari awal $78.07)
+Total Trades   : 10 (W: 6 | L: 4)
+Winrate        : 60.0%
+Total PnL      : +$14.77
+
+📈 5 TRADE TERAKHIR
+  Tanggal      Posisi  Odds    Bet Hasil        PnL
+  ------------ ------ ----- ------ ------- --------
+  2026-03-22   DOWN     52¢ $13.00 CANCEL    +$0.00
+  2026-03-22   DOWN     55¢ $10.83 MENANG    +$8.86
+  2026-03-21   DOWN     20¢ $20.00 KALAH    -$20.00
+  2026-03-20   DOWN     30¢  $6.00 KALAH     -$3.80
+  2026-03-20   DOWN     37¢ $20.00 KALAH    -$10.26
+
+
+💾 Log tersimpan: BTC-20260323-0848
+   JSON : logs/BTC-20260323-0848.json
+   TXT  : logs/BTC-20260323-0848.txt
+═══════════════════════════════════════════════════════════
